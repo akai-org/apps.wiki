@@ -21,5 +21,5 @@ For now `config.json` structure and type for each property look like this:
 ```
 - **Name** - 
 - **Technologies** -
-- **description_pl/en** -
+- **Description pl/en** -
 - **contributors** - 
