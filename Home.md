@@ -1,5 +1,5 @@
 # Introduction
-Straightforward guide how to configure how your app is presented on our website, and what purpose each option fulfills. 
+Straightforward guide how to configure how your app is presented on our website, and what purpose each option fulfills. If it's too hard to wrap your head around it please checkout [.akai folder of our repo](https://github.com/akai-org/apps/tree/main/.akai) and [page of our app](https://apps.akai.org.pl/pl/projects/apps/). Begin by creating `.akai` folder in root of your project where you will put all your files and it has to be on branch named `main`, it is required because of how we fetch the data from github.
 ## Readme files
 There should be two readme files, one in english and one in polish language. Name for each file has to follow `readme<locale>.md` pattern in camelCase eg. `readmePl.md`. Markdown formatting syntax should be compliant with github's flavored markdown. See this [guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) 
 ## Logo
